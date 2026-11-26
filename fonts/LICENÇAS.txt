@@ -1,6 +1,0 @@
-Fontes auto-hospedadas nesta pasta (subconjunto latino, só para esta página):
-
-- Newsreader, Copyright 2020 The Newsreader Project Authors
-  Licença SIL Open Font License 1.1 — https://openfontlicense.org
-- Inter, Copyright 2016-2020 The Inter Project Authors
-  Licença SIL Open Font License 1.1 — https://openfontlicense.org
